@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',()=>{const b=f.querySelector('button[type="submit"],button:not([type])');if(b){b.dataset.original=b.innerHTML;b.disabled=true;b.innerHTML='Please wait…';setTimeout(()=>{b.disabled=false;b.innerHTML=b.dataset.original},5000)}}))});
